@@ -1,5 +1,0 @@
-Authorship
-
-- Python solutions (*.py): written by me.
-- Rust ports (*/rust-port/): line-by-line ports of my Python solutions by Claude, to help learn Rust.
-- Native Rust (*/rust-native/): written by Claude from scratch in idiomatic Rust.
