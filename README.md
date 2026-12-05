@@ -4,7 +4,7 @@ My solutions to [Advent of Code 2026](https://adventofcode.com/2026).
 
 ## Authorship
 
-- **Python** (`*.py`): written by me.
+- **Python** (`solution*.py`): written by me, except `solution_improved.py`, an optimized rewrite by Claude.
 - **Rust port** (`*/rust-port/`): line-by-line ports of my Python solutions by Claude.
 - **Native Rust** (`*/rust-native/`): written by Claude from scratch in idiomatic Rust.
 
